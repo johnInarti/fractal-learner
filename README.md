@@ -1,5 +1,7 @@
 # fractal-learner
 
+[English](README.en.md)
+
 Motor de entrenamiento **determinista** en CPU, en Rust y sin dependencias: el mismo entrenamiento da la misma
 trayectoria byte a byte en cualquier máquina y con cualquier número de hilos. Es la fase F1 de la Cadena de
 Aprendizaje Verificable de FractalAI (en diseño; no está construida). Estado: pre-piloto.
