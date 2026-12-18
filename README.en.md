@@ -79,7 +79,7 @@ The data in this phase are bytes. The `athena` preset has the real tensors and t
 
 ## F1 gate on the real engine
 
-On every push to the source repository, two trajectories are compared byte for byte with `referencia-dominio-publico/` on Intel x86 and ARM Neoverse:
+The gate compares two trajectories byte for byte with `referencia-dominio-publico/` on Intel x86 and ARM Neoverse. It was designed to run on every push to the source repository, but that repository's GitHub Actions have not started since late November 2026, so today it does not run automatically:
 - ATHENA's shape: 21.0 M parameters, 30 steps;
 - `mini`: 300 steps.
 

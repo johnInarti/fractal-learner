@@ -86,9 +86,10 @@ tokenizador BPE ni el corpus de producción: eso es trabajo de datos, posterior.
 
 ## Puerta F1 sobre el motor real
 
-La trayectoria de la forma de ATHENA (21,0 M de parámetros, 30 pasos) y la de `mini` (300 pasos) se
-comparan byte a byte con `referencia-dominio-publico/` en Intel x86 y ARM Neoverse en cada push del repositorio
-de origen, junto con la re-ejecución de un paso contra las raíces de la otra arquitectura. Las referencias cambian cuando cambia el formato de las
+La puerta compara byte a byte con `referencia-dominio-publico/`, en Intel x86 y ARM Neoverse, la trayectoria
+de la forma de ATHENA (21,0 M de parámetros, 30 pasos) y la de `mini` (300 pasos), junto con la re-ejecución de
+un paso contra las raíces de la otra arquitectura. Se diseñó para correr en cada push del repositorio de origen,
+pero desde finales de noviembre de 2026 sus GitHub Actions no arrancan: hoy no corre de forma automática. Las referencias cambian cuando cambia el formato de las
 raíces; la última confirmación en x86 real se anota en `F2-RESULTADOS.md`.
 
 No medido: tokenizador BPE y corpus de producción, más de 30 pasos a la forma de ATHENA, otras
